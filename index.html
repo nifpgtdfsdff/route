@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Trace Libre — dessine ton circuit, puis pilote-le</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<header id="bar">
+  <b>TRACE<span>LIBRE</span></b>
+  <div id="tools">
+    <label>Largeur <input id="w" type="range" min="44" max="110" value="72"></label>
+    <label>Rivaux <select id="n"><option>0</option><option>3</option><option selected>5</option><option>9</option></select></label>
+    <label>Tours <select id="l"><option>1</option><option selected>3</option><option>5</option></select></label>
+    <button id="gen">Circuit au hasard</button>
+    <button id="clr">Effacer</button>
+    <button id="go" disabled>Courir</button>
+  </div>
+</header>
+<div id="hint">Dessine une boucle fermée avec la souris ou le doigt</div>
+<div id="hud" hidden><div id="pos"></div><div id="lap"></div><div id="tm"></div><div id="bs"></div><div id="sp"></div></div>
+<div id="msg" hidden></div>
+<div id="pad" hidden>
+  <div><button data-k="l">◀</button><button data-k="r">▶</button></div>
+  <div><button data-k="b">■</button><button data-k="g">▲</button></div>
+</div>
+<script src="js/track.js"></script>
+<script src="js/car.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
